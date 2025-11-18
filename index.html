@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luke Maverick Deiparine | Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+   
+  </head>
+  <body>
+    
+    <nav>
+      <div class="logo"><i class="bx bxs-disc"></i> Lukieboy</div>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="bx bx-moon"></i>
+        </button>
+      </div>
+    </nav>
+
+  
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-tag">Hello.</div>
+        <h1>I'm Luke <span>Maverick Deiparine</span></h1>
+
+        <div class="hero-social">
+          <a
+            href="https://www.facebook.com/luke.deiparine.2025"
+            class="social-icon facebook"
+            target="_blank"
+            aria-label="Facebook"
+          >
+            <i class="bx bxl-facebook"></i>
+          </a>
+          <a
+            href="https://www.instagram.com/lukieeboyyy/"
+            class="social-icon instagram"
+            target="_blank"
+            aria-label="Instagram"
+          >
+            <i class="bx bxl-instagram"></i>
+          </a>
+          <a
+            href="https://github.com/deiparineHNU"
+            class="social-icon twitter"
+            target="_blank"
+            aria-label="Twitter"
+          >
+            <i class="bx bxl-github"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-image-container">
+          <img src="heroimg.jpg" alt="Luke Maverick Deiparine" />
+        </div>
+        <div class="hero-pattern"></div>
+      </div>
+    </section>
+
+   
+    <section class="about" id="about">
+      <h2 class="section-title">About me</h2>
+      <p class="section-subtitle">
+        I'm a passionate developer in creating beautiful, functional web
+        experiences. With a keen eye for design and strong technical skills, I
+        bring ideas to life through innovative solutions.
+      </p>
+
+      <div class="about-content">
+        <div class="about-left">
+          <div class="about-text">
+            
+            <p>
+              Outside of coding, I'm an avid Ultimate Frisbee player and
+              basketball enthusiast. Sports keep me active and teach me
+              teamwork, strategy, and resilience — values I bring into every
+              project.
+            </p>
+            <p>
+              Always learning, always improving, and always excited to build
+              something awesome.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-container">
+        <h3 style="margin-bottom: 1.5rem; font-size: 1.5rem">
+          Technologies & Skills
+        </h3>
+        <div class="skills">
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Git & Github</span>
+          <span class="skill-tag">Responsive Design</span>
+        </div>
+      </div>
+    </section>
+
+  
+    <section class="projects" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">
+        Here are some of my featured projects that showcase my skills and
+        experience
+      </p>
+
+      
+
+
+      <div class="project-card fade-in">
+        <div class="project-header">
+          <div class="project-info">
+            <h3>JavaScript Calculator</h3>
+            <p>
+              A fully functional calculator application with a clean, intuitive
+              interface. Supports basic arithmetic operations, decimal
+              calculations, keyboard input, and maintains calculation history
+              for easy reference.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-code">
+          <div class="code-header">
+            <span class="code-dot red"></span>
+            <span class="code-dot yellow"></span>
+            <span class="code-dot green"></span>
+          </div>
+          <div class="code-content">
+            <div class="code-line">
+              <span class="line-number">1</span>
+              <span class="code-text"
+                ><span class="code-keyword">function</span>
+                <span class="code-function">calculate</span>(num1, operator,
+                num2) {</span
+              >
+            </div>
+            <div class="code-line">
+              <span class="line-number">2</span>
+              <span class="code-text">
+                <span class="code-keyword">switch</span>(operator) {</span
+              >
+            </div>
+            <div class="code-line">
+              <span class="line-number">3</span>
+              <span class="code-text">
+                <span class="code-keyword">case</span>
+                <span class="code-string">'+'</span>:
+                <span class="code-keyword">return</span> num1 + num2;</span
+              >
+            </div>
+            <div class="code-line">
+              <span class="line-number">4</span>
+              <span class="code-text">
+                <span class="code-keyword">case</span>
+                <span class="code-string">'-'</span>:
+                <span class="code-keyword">return</span> num1 - num2;</span
+              >
+            </div>
+            <div class="code-line">
+              <span class="line-number">5</span>
+              <span class="code-text">
+                <span class="code-keyword">case</span>
+                <span class="code-string">'*'</span>:
+                <span class="code-keyword">return</span> num1 * num2;</span
+              >
+            </div>
+            <div class="code-line">
+              <span class="line-number">6</span>
+              <span class="code-text"> }</span>
+            </div>
+            <div class="code-line">
+              <span class="line-number">7</span>
+              <span class="code-text">}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card fade-in">
+        <div class="project-header">
+          <div class="project-info">
+            <h3>SaaS Landing Page</h3>
+            <p>
+              A modern, conversion-optimized landing page for SaaS products.
+              Features smooth animations, responsive design, interactive pricing
+              tables, and integrated call-to-action elements designed to
+              maximize user engagement.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">Responsive</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-code">
+          <div class="code-header">
+            <span class="code-dot red"></span>
+            <span class="code-dot yellow"></span>
+            <span class="code-dot green"></span>
+          </div>
+          <div class="code-content">
+            <div class="code-line">
+              <span class="line-number">1</span>
+              <span class="code-text"
+                ><span class="code-comment"
+                  >// Smooth scroll animation</span
+                ></span
+              >
+            </div>
+            <div class="code-line">
+              <span class="line-number">2</span>
+              <span class="code-text"
+                ><span class="code-keyword">document</span>.<span
+                  class="code-function"
+                  >querySelectorAll</span
+                >(<span class="code-string">'a[href^="#"]'</span>)</span
+              >
+            </div>
+            <div class="code-line">
+              <span class="line-number">3</span>
+              <span class="code-text">
+                .<span class="code-function">forEach</span>(anchor => {</span
+              >
+            </div>
+            <div class="code-line">
+              <span class="line-number">4</span>
+              <span class="code-text">
+                anchor.<span class="code-function">addEventListener</span>(<span
+                  class="code-string"
+                  >'click'</span
+                >, <span class="code-keyword">function</span>(e) {</span
+              >
+            </div>
+            <div class="code-line">
+              <span class="line-number">5</span>
+              <span class="code-text">
+                e.<span class="code-function">preventDefault</span>();</span
+              >
+            </div>
+            <div class="code-line">
+              <span class="line-number">6</span>
+              <span class="code-text"> });</span>
+            </div>
+            <div class="code-line">
+              <span class="line-number">7</span>
+              <span class="code-text"> });</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="contact" id="contact">
+      <h2 class="section-title">Have a project?<br />Let's talk!</h2>
+
+      <div class="contact-content">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Enter your message"
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+   
+    <footer>
+      <div class="footer-content">
+        <p>&copy; 2024 Luke Maverick Deiparine. All rights reserved.</p>
+        <div class="social-links">
+          <a
+            href="https://github.com/deiparineHNU"
+            class="social-link"
+            target="_blank"
+            aria-label="GitHub"
+            ><i class="bx bxl-github"></i
+          ></a>
+          <a
+            href="https://www.facebook.com/luke.deiparine.2025"
+            class="social-link"
+            target="_blank"
+            aria-label="LinkedIn"
+            ><i class="bx bxl-facebook"></i
+          ></a>
+          <a
+            href="https://www.instagram.com/lukieeboyyy/"
+            class="social-link"
+            target="_blank"
+            aria-label="Twitter"
+            ><i class="bx bxl-instagram"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" />
+    
+  </body>
+</html>
